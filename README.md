@@ -13,3 +13,4 @@ AI/ML/SWE Enthusiast
 | :--- | :--- |
 | **[cppdesk](https://github.com/oocsng/cppdesk)** | Fast, lightweight remote desktop for LAN networks, inspired by RustDesk |
 | **[OOP-AI-Agent](https://github.com/oocsng/OOP-AI-Agent)** | Modular C++26 ReAct AI agent framework |
+| **[context-that-remembers](https://github.com/oocsng/context-that-remembers)** | Context-aware Japanese-to-Vietnamese manga translation pipeline |
